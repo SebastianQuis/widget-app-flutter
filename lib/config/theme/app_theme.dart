@@ -22,7 +22,11 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorSchemeSeed: colorList[selectedColor],
-      appBarTheme: AppBarTheme(centerTitle: true),
+      appBarTheme: AppBarTheme(
+        centerTitle: true,
+        backgroundColor: Colors.white,
+      ),
+      scaffoldBackgroundColor: Colors.white,
     );
   }
 }
